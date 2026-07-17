@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    background: rgb(39, 50, 61);
+    color: white;
+}
+
+#body {
+    margin: 90px 40px;
+}
+
+.green {
+    color: rgb(61, 255, 126);
+}
+
+button {
+    background-color: rgb(31, 121, 61);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: none;
+}
+
+#passwordsection {
+    display: flex;
+    margin-top: 50px;
+}
+
+.password {
+    padding-top: 10px;
+    padding-left: 10px;
+    border-radius: 10px;
+    margin-right: 40px;
+    width: 270px;
+    height: 30px;
+    background-color: rgb(73, 94, 114);
+}
